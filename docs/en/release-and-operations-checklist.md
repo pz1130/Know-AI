@@ -116,7 +116,7 @@ Every P1/P2 adds its triggering samples to the eval set so the same error cannot
 
 Postmortems chase which defence failed, not individuals; but the §4.2 trail of "who confirmed what, based on which input" must be reconstructable from audit logs; if it isn't, that is itself a follow-up.
 
-Sources (OTel attribute and event names): https://github.com/open-telemetry/semantic-conventions-genai (docs/gen-ai/ gen-ai-spans.md, gen-ai-agent-spans.md, gen-ai-metrics.md, gen-ai-events.md), https://github.com/open-telemetry/semantic-conventions-genai/releases/tag/v0.1.0 , checked 2026-11-30.
+Sources (OTel attribute and event names): https://github.com/open-telemetry/semantic-conventions-genai (docs/gen-ai/ gen-ai-spans.md, gen-ai-agent-spans.md, gen-ai-metrics.md, gen-ai-events.md), https://github.com/open-telemetry/semantic-conventions-genai/releases/tag/v0.1.0 , checked 2026-12-07.
 
 ---
 
