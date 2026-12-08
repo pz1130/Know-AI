@@ -1,7 +1,7 @@
 # Know-Your-AI (KYA)
 
 [![Hugging Face Space](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Know--Your--AI-yellow)](https://huggingface.co/spaces/pz1130/Know-Your-AI)
-[![CI](https://github.com/pz1130/agent-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/pz1130/agent-platform/actions/workflows/ci.yml)
+[![CI](https://github.com/pz1130/Know-AI/actions/workflows/ci.yml/badge.svg)](https://github.com/pz1130/Know-AI/actions/workflows/ci.yml)
 
 给行内 IT 内训和架构师选型用的交互式静态站点。从 LLM 到 Agent 的概念层级、Agent 的 A×B 定义体系、AI 需求分诊、形态选型打分、术语与自测，都放在一个可点击的网页里，背后是一组可以单独阅读的 Markdown 文稿。
 
