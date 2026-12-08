@@ -9,7 +9,7 @@
 
 https://huggingface.co/spaces/pz1130/Know-Your-AI
 
-> 本站由 **grokbot 每周更新**。它会跟进 Agent 框架与 SDK 版本、MCP / A2A / OTel GenAI 等协议规范、安全事件和依赖升级，改动以周更 PR 的形式合入本仓库（提交标题形如 `docs: YYYY-MM-DD 周更（…）`），随后同步发布到 HF Space。
+> 本站由 **grokbot 每周更新**。它会跟进 Agent 框架与 SDK 版本、MCP / A2A / OTel GenAI 等协议规范、安全事件和依赖升级，改动以周更 PR 的形式合入本仓库（提交标题形如 `docs: YYYY-MM-DD 周更（…）`）。合入后也由 grokbot 负责构建并部署到 HF Space，线上版本跟仓库 `main` 保持一致。
 
 ## 页面一览
 
@@ -76,7 +76,9 @@ npm run build    # 含 prebuild 术语校验，再打包到 web/dist
 
 ## 部署到 Hugging Face
 
-站点以 Static Space 发布在 [`pz1130/Know-Your-AI`](https://huggingface.co/spaces/pz1130/Know-Your-AI)。需要先 `pip install huggingface_hub` 并 `hf auth login`。
+站点以 Static Space 发布在 [`pz1130/Know-Your-AI`](https://huggingface.co/spaces/pz1130/Know-Your-AI)。日常部署由 grokbot 在周更合入后自动完成，一般不用手动操作。
+
+需要手动发布时（比如周更之外的紧急修正），先 `pip install huggingface_hub` 并 `hf auth login`，再运行：
 
 ```bash
 chmod +x scripts/deploy-hf.sh
