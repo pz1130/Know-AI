@@ -507,7 +507,7 @@
 
 以为记日志就够了，不够。传统日志记"发生了什么"；AI 系统还需要记"当时模型看到了什么"：完整上下文、检索到的片段、工具返回的原始内容。少了这些，事后看到一个错误答案，分不清是检索错了、上下文被截断了，还是模型判断错了。放款问答答错金额、授标助手引用了过期评标意见，没有链路回放就只能靠猜。
 
-**和 OTel GenAI 语义约定的对应**（核对于 2026-12-07）。GenAI 约定已从 OpenTelemetry 核心约定仓库迁到独立仓库 `semantic-conventions-genai`。2026-11-21 发布了该仓库的首个独立版本 v0.1.0，文档状态仍是 Development（实验），schema 按仓库 manifest 和发布说明为 `semconv-genai-dev/0.1.0-dev`（对应 URL `https://opentelemetry.io/schemas/semconv-genai-dev/0.1.0-dev` 截至 2026-12-07 仍返回 404，待核实是否尚未同步到官网）。名字仍可能变。选型时要求"按 OTel GenAI 约定输出"即可，不要把具体属性名写死进合同。
+**和 OTel GenAI 语义约定的对应**（核对于 2026-12-14）。GenAI 约定已从 OpenTelemetry 核心约定仓库迁到独立仓库 `semantic-conventions-genai`。2026-11-21 发布了该仓库的首个独立版本 v0.1.0，文档状态仍是 Development（实验），schema 按仓库 manifest 和发布说明为 `semconv-genai-dev/0.1.0-dev`（对应 URL `https://opentelemetry.io/schemas/semconv-genai-dev/0.1.0-dev` 截至 2026-12-14 仍返回 404，待核实是否尚未同步到官网）。名字仍可能变。选型时要求"按 OTel GenAI 约定输出"即可，不要把具体属性名写死进合同。
 
 | 手册里的概念 | OTel span / 属性 / 指标 | 说明 |
 |---|---|---|
